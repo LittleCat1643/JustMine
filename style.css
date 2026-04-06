@@ -1,0 +1,211 @@
+:root {
+    --dark-red: #6b0f29;
+    --red: #c9184a;
+    --green: #548c2f;
+    --turquoise: #00a896;
+    --blue: #0466c8;
+    --dark-blue: #003c78;
+    --purple: #7209b7;
+    --light-gray: #ffffff;
+    --gray: #eeeeee;
+    --dark-gray: #cccccc;
+    --darkest-gray: #aaaaaa;
+    --black: #000000;
+}
+
+* {
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    -webkit-tap-highlight-color: transparent;
+    border: none;
+    outline: none;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: var(--gray);
+}
+
+.scenes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.scenes > .game {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+.scenes > .game > div {
+    width: 100%;
+    max-width: 500px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 3px var(--dark-gray);
+}
+
+.header > div > .screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    width: 108px;
+    background: var(--black);
+}
+
+.header > div > .screen > span {
+    font-family: 'Press Start 2P', system-ui;
+    color: var(--red);
+    font-size: 32px;
+}
+
+.header > .smile > .image {
+    border-left: solid 3px var(--light-gray);
+    border-top: solid 3px var(--light-gray);
+    border-right: solid 3px var(--dark-gray);
+    border-bottom: solid 3px var(--dark-gray);
+    background: var(--gray);
+    padding: 6px;
+    width: 36px;
+    height: 36px;
+}
+
+.header > .smile > .image:active {
+    border-left: solid 3px var(--dark-gray);
+    border-top: solid 3px var(--dark-gray);
+    border-right: solid 3px var(--light-gray);
+    border-bottom: solid 3px var(--light-gray);
+    background: var(--gray);
+}
+
+.header > .smile > .image > img {
+    width: 36px;
+    height: 36px;
+}
+
+.layout > .field {
+    max-width: 500px;
+    max-height: 500px;
+    width: 100vw;
+    height: 100vw;
+}
+
+.layout > .field > .line {
+    display: flex;
+}
+
+.layout > .field > .line > .cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Archivo Black', sans-serif;
+    border-left: solid 3px var(--light-gray);
+    border-top: solid 3px var(--light-gray);
+    border-right: solid 3px var(--dark-gray);
+    border-bottom: solid 3px var(--dark-gray);
+    background: var(--gray);
+    flex: 1;
+    aspect-ratio: 1 / 1;
+}
+
+.layout > .field > .line > .opened {
+    background: var(--dark-gray);
+    border: solid 3px var(--dark-gray);
+    outline: solid 1px var(--darkest-gray);
+}
+
+.layout > .field > .line > .mine {
+    background: var(--dark-gray) url('images/mine.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.layout > .field > .line > .flag {
+    background: var(--gray) url('images/flag.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 75%;
+}
+
+.layout > .field > .line > .number-1 {
+    color: var(--blue);
+}
+
+.layout > .field > .line > .number-2 {
+    color: var(--green);
+}
+
+.layout > .field > .line > .number-3 {
+    color: var(--red);
+}
+
+.layout > .field > .line > .number-4 {
+    color: var(--dark-blue);
+}
+
+.layout > .field > .line > .number-5 {
+    color: var(--dark-red);
+}
+
+.layout > .field > .line > .number-6 {
+    color: var(--turquoise);
+}
+
+.layout > .field > .line > .number-7 {
+    color: var(--purple);
+}
+
+.layout > .field > .line > .number-8 {
+    color: var(--darkest-gray);
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.footer > .toggle {
+    border-left: solid 3px var(--light-gray);
+    border-top: solid 3px var(--light-gray);
+    border-right: solid 3px var(--dark-gray);
+    border-bottom: solid 3px var(--dark-gray);
+    background: var(--gray);
+    padding: 8px;
+    width: 42px;
+    height: 42px;
+}
+
+.footer > .toggle:active {
+    border-left: solid 3px var(--dark-gray);
+    border-top: solid 3px var(--dark-gray);
+    border-right: solid 3px var(--light-gray);
+    border-bottom: solid 3px var(--light-gray);
+    background: var(--gray);
+}
+
+.footer > .toggle > img {
+    width: 42px;
+    height: 42px;
+}
